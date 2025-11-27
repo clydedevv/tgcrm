@@ -43,7 +43,7 @@ def enrich_lead_with_ai(
     # For the sake of this MVP repo, we will print to log and return unchanged
     # or simulate a response if you want to test "mock" AI.
     
-    print(f"[AI Enrichment] Calling {settings.AI_PROVIDER} with prompt length {len(prompt)}")
+    print(f"[AI Enrichment] Calling {settings.AI_PROVIDER} (model: {settings.AI_MODEL}) with prompt length {len(prompt)}")
     
     # SIMULATION:
     # response_json_str = call_llm(prompt)

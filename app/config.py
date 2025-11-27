@@ -6,6 +6,7 @@ class Settings(BaseSettings):
     DATABASE_URL: str = "sqlite:///./db.sqlite3"
     ENABLE_AI_ENRICHMENT: bool = False
     AI_PROVIDER: str = "openai"  # "anthropic" or "openai"
+    AI_MODEL: str = "gpt-4o"     # e.g. "gpt-4o", "claude-3-5-sonnet-20240620"
     AI_API_KEY: str = ""
     
     # Docker/Deployment specific
