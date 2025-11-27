@@ -24,8 +24,5 @@ RUN poetry install --no-interaction --no-ansi --no-root
 
 COPY . .
 
-# Install the app package itself
-RUN poetry install --no-interaction --no-ansi
-
 CMD ["./start.sh"]
 

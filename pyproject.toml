@@ -1,4 +1,5 @@
 [tool.poetry]
+package-mode = false
 name = "tg-crm-bot"
 version = "0.1.0"
 description = "Telegram-native CRM spine"
